@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio cá nhân của Duong Chi Trung, chuyên gia Khoa học Dữ liệu và AI tại TP.HCM, Việt Nam">
+    <meta name="keywords" content="Duong Chi Trung, Data Science, AI, Machine Learning, Portfolio, Vietnam">
+    <meta name="author" content="Duong Chi Trung">
+    <title>Duong Chi Trung - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#hero" class="logo">Duong Chi Trung</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <img src="images/profile.jpg" alt="Duong Chi Trung" class="profile-img">
+            <h1>Hello, I'm <span>Duong Chi Trung</span></h1>
+            <h2>I am a <span id="typed"></span><span id="typed-cursor">|</span></h2>
+            <a href="#contact" class="btn"><i class="fas fa-envelope"></i> Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+                <div class="section-text">
+                    <p>
+                        I'm a Data Science student at Industry University of Ho Chi Minh City (IUH), passionate about AI and data-driven solutions. With expertise in Python, SQL, and machine learning frameworks, I have contributed to projects in financial analysis, recommendation systems, and multimodal AI. I'm eager to collaborate on innovative projects and solve real-world challenges.
+                    </p>
+
+                    <div class="personal-info-grid">
+                        <div>
+                        <p><strong>Full Name:</strong> Duong Chi Trung</p>
+                        <p><strong>Date of Birth:</strong> November 11, 2004</p>
+                        <p><strong>Gender:</strong> Male</p>
+                        <p><strong>Location:</strong> Ho Chi Minh City, Vietnam</p>
+                        <p><strong>Phone:</strong> +84 337 571 104</p>
+                        </div>
+                        <div>
+                        <p><strong>Email:</strong> <a href="mailto:duongchitrung1104@gmail.com">duongchitrung1104@gmail.com</a></p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/HiTranh2504" target="_blank">github.com/HiTranh2504</a></p>
+                        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/duong-chi-trung-379288338/" target="_blank">linkedin.com/in/duong-chi-trung</a></p>
+                        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/duongchitrung2504/" target="_blank">facebook.com/duongchitrung2504</a></p>
+                        </div>
+                    </div>
+                </div>
+
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="card">
+                <h3>Ho Chi Minh City University of Industry (IUH)</h3>
+                <p>08/2022 - Present | Major: Data Science</p>
+                <p>GPA: 3.56/4.0 | TOEIC: 695</p>
+                <p>Received scholarships for academic excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="card">
+                <h3>AI Research Internship</h3>
+                <p>07/2025 - Present | National Chung Cheng University, Taiwan</p>
+                <ul>
+                    <li>In this position, I focus on conducting in-depth research on single-image 3D human mesh reconstruction using diffusion methods, focusing on high-resolution models (over 6,800 vertices) and improving mesh realism through optimizing the prediction of joint, pose, and shape parameters.</li>
+                    <li>Research and propose strategies to improve the efficiency of multi-hypothesis fusion, including improving HypoNet and ScoreNet base on ScoreHypo and developing a custom Fusion-Net module.</li>
+                </ul>
+            </div>
+            {% comment %} <div class="card">
+                <h3>AI Data Labeling in Mathematics</h3>
+                <p>04/2025 - Present | Tbrain LLC</p>
+                <ul>
+                    <li>Created questions, answers, and explanations for math textbook images.</li>
+                    <li>Contributed to AI model training for educational applications.</li>
+                </ul>
+            </div> {% endcomment %}
+            <div class="card">
+                <h3>Brain Research Consultants</h3>
+                <p>06/2024 - Present | Worldquant Brain Co.</p>
+                <ul>
+                    <li>Developed Alphas for stock market prediction.</li>
+                    <li>Automated repetitive tasks using programming.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Research and Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <a href="https://github.com/HiTranh2504/Group-Recommendation-System-using-Multidimentional-Vector-Ranking-.git" target="_blank">
+                        <img src="images/project1.jpg" alt="Multidimensional Vector Ranking">
+                        <h3>Multidimensional Vector Ranking for GRS</h3>
+                        <p>2025 | International Conference on Computational Collective Intelligence. <br>ReLU-based vector ranking for group movie preferences, evaluated on MovieLens-100k.</p>
+                    </a>  
+                </div>
+                <div class="project-card">
+                    <a href="https://drive.google.com/file/d/185M1jAhiB3ksbBJcMrBrAceKLfOE7dW5/view" target="_blank">
+                        <img src="images/project2.jpg" alt="IUH Training Program Management">
+                        <h3>IUH Training Program Management</h3>
+                        <p>2024 | Young Scientist Conference at IUH.<br>System for AUN/ABET accreditation using Django and ReactJS.</p>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="https://github.com/ngohongthong1832004/chatbot-finacial-langgraph.git" target="_blank">
+                        <img src="images/project3.jpg" alt="Agentic Financial System">
+                        <h3>Agentic Financial System Using Langgraph.</h3>
+                        <p>2025 | Github.<br>Production-grade financial system with LangGraph, RAG, and SQL.</p>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="https://github.com/HiTranh2504/Multimodal-Sarcasm-Detection-UIT2024.git" target="_blank">
+                        <img src="images/project4.jpg" alt="Sarcasm Detection">
+                        <h3>Multimodal Sarcasm Detection</h3>
+                        <p>2024 | UIT Data Science Challenge.<br>Multimodal classifier using XLM-RoBERTa and ViT, Top 4 Public Test.</p>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="https://github.com/HiTranh2504/ISIC-2024---Skin-Cancer-Detection-with-3D-TBP.git" target="_blank">
+                        <img src="images/project5.jpg" alt="Skin Cancer Detection">
+                        <h3>Building Skin Cancer Detection Model with 3D-TBP</h3>
+                        <p>2024 | ISIC Competition Kaggle.<br>Develop image-based CNN algorithms to identify histologically confirmed skin cancer cases with a single lesion cut from 3D TBP.</p>
+                    </a>    
+                </div>
+                <div class="project-card">
+                    <a href="https://github.com/HiTranh2504/streaming-data-realtime.git" target="_blank">
+                        <img src="images/project6.png" alt="">
+                        <h3>Streaming Data Realtime</h3>
+                        <p>2025 | Github.<br>Building an end-to-end data engineering pipeline. It covers each stage from data ingestion to processing and finally to storage, utilizing a robust tech stack that includes Apache Airflow, Python, Apache Kafka, Apache Zookeeper, Apache Spark, and Cassandra. Everything is containerized using Docker for ease of deployment and scalability.</p>
+                    </a>    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="section">
+        <div class="container">
+            <h2 class="section-title">Awards & Achievements</h2>
+            <div class="card">
+                <ul class="certificates">
+                    <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/PQYNHSD2ZI77" target="_blank">Google Data Analytics Certificate</a></li>
+                    <li><a href="https://drive.google.com/file/d/1wRSRtXG0dbkwP07nl_M3I6zx586Wqree/view?usp=sharing" target="_blank">ASEAN Data Science Explorers Certificate</a></li>
+                    <li><a href="https://drive.google.com/file/d/1BVZbQQg6ni6le7MNqjbgm_GpN4sfhnw8/view" target="_blank">Merged Alpha Performance 2024, Worldquant Brain Co. - Rank 9 Vietnam, Rank 42 Global</a></li>
+                    <li><a href="https://drive.google.com/file/d/19eF99dTv9DPmAaHulal4T2EASMXvIMVK/view" target="_blank">International QUANT Championship 2024, Worldquant Brain Co. - Top 20% Global</a></li>
+                    <li>Manager & Mentor, IUH AI Club - Organized Python course for over 250 students</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="card">
+                <ul class="skill-list">
+                    <li><i class="fas fa-check-circle"></i> Python (Data Science, Automation, Scripting)</li>
+                    <li><i class="fas fa-check-circle"></i> SQL </li>
+                    <li><i class="fas fa-check-circle"></i> Machine Learning & Deep Learning (Scikit-learn, PyTorch, TensorFlow)</li>
+                    <li><i class="fas fa-check-circle"></i> Data Visualization (Matplotlib, Seaborn, Tableau)</li>
+                    <li><i class="fas fa-check-circle"></i> Financial & Quantitative Analysis (Alpha Design, Market Research)</li>
+                    <li><i class="fas fa-check-circle"></i> Tools: Git, LangGraph, Langchain, Hugging Face, Google Colab</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <form action="https://formspree.io/f/xrbkqdrp" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="phone" placeholder="Your Phone">
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Duong Chi Trung. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://kaggle.com" target="_blank"><i class="fas fa-code"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
