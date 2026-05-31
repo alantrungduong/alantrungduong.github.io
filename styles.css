@@ -13,13 +13,30 @@ body {
     overflow-x: hidden;
 }
 
+
+/* Global link defaults: black text, no underline */
+
+a,
+a:visited {
+    color: #0F172A;
+    text-decoration: none;
+}
+
+a:hover,
+a:focus {
+    color: #0F172A;
+    text-decoration: none;
+}
+
 .container {
     max-width: 1140px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
+
 /* Navbar */
+
 .navbar {
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(8px);
@@ -76,7 +93,7 @@ body {
 }
 
 .nav-links a:hover {
-    color: #6B7280;
+    color: #0F172A;
     transform: translateY(-2px);
 }
 
@@ -87,7 +104,9 @@ body {
     cursor: pointer;
 }
 
+
 /* Hero */
+
 .hero {
     background: linear-gradient(to bottom, #F8FAFC 0%, #F3F4F6 100%);
     color: #0F172A;
@@ -109,9 +128,15 @@ body {
 }
 
 @keyframes gradientShift {
-    0% { transform: translateX(0); }
-    50% { transform: translateX(-10%); }
-    100% { transform: translateX(0); }
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-10%);
+    }
+    100% {
+        transform: translateX(0);
+    }
 }
 
 .profile-img {
@@ -124,6 +149,7 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.5s ease;
 }
+
 
 /* .personal-info {
     list-style: none;
@@ -147,7 +173,8 @@ body {
     text-decoration: underline;
 }
  */
- .personal-info-grid {
+
+.personal-info-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 32px;
@@ -166,39 +193,84 @@ body {
     color: #1E293B;
 }
 
-.personal-info-grid p > strong {
-    flex: 0 0 130px; /* giữ cứng chiều rộng label */
+.personal-info-grid p>strong {
+    flex: 0 0 130px;
+    /* giữ cứng chiều rộng label */
     font-weight: 600;
     color: #0F172A;
 }
 
 .personal-info-grid a {
-    color: #2563EB;
+    color: #0F172A;
+    /* use black-like color */
     text-decoration: none;
     word-break: break-word;
 }
 
 .personal-info-grid a:hover {
-    text-decoration: underline;
-    color: #1D4ED8;
+    text-decoration: none;
+    color: #0F172A;
 }
 
 
+/* Social icons and inline contact layout in About section */
+
+.personal-info-grid .social-icons {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    /* center social icons horizontally */
+    margin-bottom: 8px;
+}
+
+.personal-info-grid .social-icons a {
+    color: #0F172A;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.personal-info-grid .social-icons a .fa-github,
+.personal-info-grid .social-icons a .fa-linkedin {
+    font-size: 1.25rem;
+}
+
+.personal-info-grid .social-icons a span {
+    font-size: 0.95rem;
+    color: #1E293B;
+}
+
+.personal-info-grid .contact-inline {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    grid-column: 1 / -1;
+    /* span full width */
+    justify-content: space-between;
+    /* distribute items evenly */
+    flex-wrap: nowrap;
+}
+
+.personal-info-grid .contact-inline p {
+    margin: 0;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.personal-info-grid .contact-inline a {
+    color: #0F172A;
+    text-decoration: none;
+}
 
 .profile-img:hover {
     transform: scale(1.05);
-}
-
-.hero h1 {
-    font-size: 2.8rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-    letter-spacing: -0.5px;
-    animation: fadeInUp 1s ease-out;
-}
-
-.hero h1 span {
-    color: #6B7280;
 }
 
 .hero h2 {
@@ -216,14 +288,45 @@ body {
     animation: blink 0.7s infinite;
 }
 
+.personal-info-grid .full-name {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .personal-info-grid {
+        grid-template-columns: 1fr;
+    }
+    .personal-info-grid .contact-inline {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+    }
+    .personal-info-grid .social-icons a span {
+        display: inline-block;
+    }
+}
+
 @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
 }
 
 @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .btn {
@@ -280,12 +383,13 @@ body {
 }
 
 .project-card a:hover {
-    text-decoration: underline;
-    color: #4B5563; /* màu xám đậm nhẹ khi hover, tinh tế */
+    color: #0F172A;
+    /* keep hover color consistent (black) */
 }
 
 
 /* Sections */
+
 .section {
     padding: 100px 0;
     position: relative;
@@ -343,7 +447,8 @@ body {
     margin-bottom: 12px;
 }
 
-.card p, .card ul {
+.card p,
+.card ul {
     font-size: 1rem;
     color: #1E293B;
     line-height: 1.7;
@@ -354,11 +459,13 @@ body {
     margin-left: 20px;
 }
 
+
 /* Project Grid */
+
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
 }
 
 .project-card {
@@ -376,7 +483,7 @@ body {
 
 .project-card img {
     width: 100%;
-    height: 200px;
+    height: 240px;
     object-fit: cover;
     border-bottom: 1px solid #E5E7EB;
     transition: transform 0.5s ease;
@@ -399,7 +506,52 @@ body {
 }
 
 
+/* Skills grid and skill cards */
+
+.skills-grid {
+    display: block;
+    /* stack cards vertically like Awards section */
+}
+
+.skill-card {
+    margin-bottom: 16px;
+}
+
+.skill-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.skill-card ul {
+    list-style: disc;
+    margin-left: 18px;
+}
+
+.skill-card ul li {
+    margin-bottom: 8px;
+}
+
+
+/* Tag chips inside skill cards */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags .tag {
+    background: #F1F5F9;
+    color: #0F172A;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+
 /* Certificates */
+
 .certificates a {
     color: inherit;
     text-decoration: none;
@@ -408,11 +560,12 @@ body {
 
 .certificates a:hover {
     color: #4B5563;
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 
 /* Skills */
+
 .skill-list {
     list-style: none;
     padding: 0;
@@ -431,7 +584,6 @@ body {
     margin-right: 10px;
     min-width: 20px;
 }
-
 
 .skill-item {
     margin-bottom: 16px;
@@ -461,7 +613,9 @@ body {
     transition: width 1s ease-out;
 }
 
+
 /* Contact Form */
+
 form {
     max-width: 600px;
     margin: 0 auto;
@@ -470,7 +624,8 @@ form {
     gap: 16px;
 }
 
-form input, form textarea {
+form input,
+form textarea {
     padding: 12px 16px;
     border: 1px solid #E5E7EB;
     border-radius: 8px;
@@ -480,7 +635,8 @@ form input, form textarea {
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-form input:focus, form textarea:focus {
+form input:focus,
+form textarea:focus {
     outline: none;
     border-color: #6B7280;
     box-shadow: 0 0 8px rgba(107, 114, 128, 0.2);
@@ -495,7 +651,9 @@ form button {
     align-self: flex-start;
 }
 
+
 /* Footer */
+
 footer {
     background: #0F172A;
     color: #FFFFFF;
@@ -532,7 +690,9 @@ footer p {
     transform: scale(1.2);
 }
 
+
 /* Responsive */
+
 @media (max-width: 768px) {
     .nav-links {
         display: none;
@@ -545,51 +705,43 @@ footer p {
         padding: 24px;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     }
-
     .nav-links.active {
         display: flex;
     }
-
     .menu-toggle {
         display: block;
     }
-
     .hero {
         padding: 120px 0 80px;
     }
-
     .hero h1 {
         font-size: 2.2rem;
     }
-
     .hero h2 {
         font-size: 1.4rem;
     }
-
     .section {
         padding: 80px 0;
     }
-
     .section-title {
         font-size: 1.9rem;
     }
-
     .project-grid {
         grid-template-columns: 1fr;
     }
-
     .skill-item {
         flex-direction: column;
         align-items: flex-start;
     }
-
     .skill-item span {
         flex: none;
         margin-bottom: 8px;
     }
 }
 
+
 /* Fade-in effect */
+
 .fade-in {
     opacity: 0;
     transform: translateY(20px);

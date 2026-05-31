@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,16 +12,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container">
-            <a href="#hero" class="logo">Duong Chi Trung</a>
+            <a href="#hero" class="logo">Alan Duong</a>
             <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#publications">Publications</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#awards">Awards</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -35,7 +37,7 @@
         <div class="hero-bg"></div>
         <div class="container">
             <img src="images/profile.jpg" alt="Duong Chi Trung" class="profile-img">
-            <h1>Hello, I'm <span>Duong Chi Trung</span></h1>
+            <h1>Hello, I'm <span>Duong Chi Trung (Alan)</span></h1>
             <h2>I am a <span id="typed"></span><span id="typed-cursor">|</span></h2>
             <a href="#contact" class="btn"><i class="fas fa-envelope"></i> Get in Touch</a>
         </div>
@@ -45,27 +47,33 @@
     <section id="about" class="section">
         <div class="container">
             <h2 class="section-title">About Me</h2>
-                <div class="section-text">
-                    <p>
-                        I'm a Data Science student at Industry University of Ho Chi Minh City (IUH), passionate about AI and data-driven solutions. With expertise in Python, SQL, and machine learning frameworks, I have contributed to projects in financial analysis, recommendation systems, and multimodal AI. I'm eager to collaborate on innovative projects and solve real-world challenges.
-                    </p>
+            <div class="section-text">
+                <p>
+                    AI & Machine Learning Researcher and Engineer with expertise in Deep Learning, Computer Vision, and Multimodal Learning. Experienced in designing end-to-end research pipelines, formulating learning problems, and developing novel model architectures for
+                    complex real-world tasks and developing novel architectures for problems including 3D Human Mesh Reconstruction, Multimodal Reasoning, and statistical modeling. Proficient in Python , PyTorch, and TensorFlow, with hands-on experience
+                    in large-scale experimentation.
+                </p>
 
-                    <div class="personal-info-grid">
-                        <div>
-                        <p><strong>Full Name:</strong> Duong Chi Trung</p>
-                        <p><strong>Date of Birth:</strong> November 11, 2004</p>
-                        <p><strong>Gender:</strong> Male</p>
-                        <p><strong>Location:</strong> Ho Chi Minh City, Vietnam</p>
-                        <p><strong>Phone:</strong> +84 337 571 104</p>
-                        </div>
-                        <div>
-                        <p><strong>Email:</strong> <a href="mailto:duongchitrung1104@gmail.com">duongchitrung1104@gmail.com</a></p>
-                        <p><strong>GitHub:</strong> <a href="https://github.com/HiTranh2504" target="_blank">github.com/HiTranh2504</a></p>
-                        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/duong-chi-trung-379288338/" target="_blank">linkedin.com/in/duong-chi-trung</a></p>
-                        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/duongchitrung2504/" target="_blank">facebook.com/duongchitrung2504</a></p>
-                        </div>
+                <div class="personal-info-grid">
+                    <div class="social-icons">
+                        <a class="social-link" href="https://github.com/HiTranh2504" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                            <span>Github</span>
+                        </a>
+                        <a class="social-link" href="https://www.linkedin.com/in/duong-chi-trung-379288338/" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+
+
+                    <div class="contact-inline">
+                        <p><i class="fas fa-map-marker-alt"></i><span>Ho Chi Minh City, Vietnam</span></p>
+                        <p><i class="fas fa-phone"></i><span>+84 337 571 104</span></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:alan.trungduong@gmail.com">alan.trungduong@gmail.com</a></p>
                     </div>
                 </div>
+            </div>
 
 
         </div>
@@ -76,9 +84,9 @@
         <div class="container">
             <h2 class="section-title">Education</h2>
             <div class="card">
-                <h3>Ho Chi Minh City University of Industry (IUH)</h3>
-                <p>08/2022 - Present | Major: Data Science</p>
-                <p>GPA: 3.56/4.0 | TOEIC: 695</p>
+                <h3>Industry University of Ho Chi Minh City (IUH)</h3>
+                <p>09/2022 - Present | Major: Data Science</p>
+                <p>GPA: 3.58/4.0</p>
                 <p>Received scholarships for academic excellence</p>
             </div>
         </div>
@@ -89,28 +97,71 @@
         <div class="container">
             <h2 class="section-title">Experience</h2>
             <div class="card">
-                <h3>AI Research Internship</h3>
-                <p>07/2025 - Present | National Chung Cheng University, Taiwan</p>
+                <h3>AI Engineer</h3>
+                <p>01/2026 - Present | <a href="https://blueboltsoftware.com/">BlueBolt Software, Vietnam</a></p>
                 <ul>
-                    <li>In this position, I focus on conducting in-depth research on single-image 3D human mesh reconstruction using diffusion methods, focusing on high-resolution models (over 6,800 vertices) and improving mesh realism through optimizing the prediction of joint, pose, and shape parameters.</li>
-                    <li>Research and propose strategies to improve the efficiency of multi-hypothesis fusion, including improving HypoNet and ScoreNet base on ScoreHypo and developing a custom Fusion-Net module.</li>
+                    <li>Designed an end-to-end YOLO-based computer vision pipeline for real-time card corner detection in production environments. Implemented robust dataset validation and augmentation strategies to handle <b>motion blur</b>, <b>glare</b>,
+                        <b>noise</b>, and compression artifacts from
+                        <b>surveillance stream processing</b>.
+                    </li>
+                    <li>Optimized training and inference across GPU environments (AMP, batch tuning, multi-worker data loading) to ensure stable and efficient deployment. (The practical requirement demands 100\% accuracy in real-world test scenarios under
+                        operational constraints.).</li>
                 </ul>
             </div>
-            {% comment %} <div class="card">
-                <h3>AI Data Labeling in Mathematics</h3>
-                <p>04/2025 - Present | Tbrain LLC</p>
+
+            <div class="card">
+                <h3>AI Research Internship</h3>
+                <p>07/2025 - 11/2025 | <a href="https://www.ccu.edu.tw/">National Chung Cheng University, Taiwan</a></p>
                 <ul>
-                    <li>Created questions, answers, and explanations for math textbook images.</li>
-                    <li>Contributed to AI model training for educational applications.</li>
+                    <li>Conducted research on single-image 3D Human Mesh Reconstruction using diffusion models under <a href="https://scholar.google.com/citations?user=Lv6q7ioAAAAJ&hl=en">Prof. Wen-Nung
+                            Lie</a>, focusing on multi-hypothesis generation and high-resolution meshes (6,800+ vertices), improving realism via joint, pose, and shape optimization..
+                    </li>
+                    <li>Proposed <b>ScoreNet-X</b>, a novel architecture for multi-hypothesis scoring consisting of <b>Normalization</b>, <b>MeshTokenizer</b>, and a
+                        <b>GraphFormer</b>-based backbone, and implementing a <b>Dual-head scoring</b> mechanism for ranking and regression tasks.
+                    </li>
+                    <li>
+                        Achieved <b>3-4%</b> improvement in MPJPE & MPVE on H36M and 3DPW benchmarks, while reducing model size and computation by over <b>80%</b>
+                    </li>
                 </ul>
-            </div> {% endcomment %}
+            </div>
+
             <div class="card">
                 <h3>Brain Research Consultants</h3>
-                <p>06/2024 - Present | Worldquant Brain Co.</p>
+                <p>06/2024 - 07/2025 | <a href="https://www.worldquant.com/careers/">Worldquant Brain Co., Vietnam</a>
+                </p>
                 <ul>
-                    <li>Developed Alphas for stock market prediction.</li>
-                    <li>Automated repetitive tasks using programming.</li>
+                    <li>In this position, I focus on researching and developing Alphas (models predicting equity market price movements), followed by statistical analysis to assess outcomes through hypothesis testing.
+                    </li>
+                    <li>Employing computer programming to automate repetitive tasks and leverage the capabilities.</li>
                 </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="card">
+                <h3>Multidimensional Vector Ranking Algorithm for the Group Recommendation System</h3>
+                <p>
+                    <b>Le, P.-L., Duong, C.-T., Thai, N.-T.-M., Xin, Q.-H., Nguyen, N. V.</b> (2025).<br> In <i>Proceedings of the International Conference on Computational Collective Intelligence (ICCCI 2025)</i> (pp. 56-71). Springer Nature Switzerland.
+                </p>
+                <p>
+                    DOI: <a href="https://doi.org/10.1007/978-3-032-10202-7_5" target="_blank">https://doi.org/10.1007/978-3-032-10202-7_5</a><br>
+                    <b>(CORE B)</b>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>A Deep Learning Model for Drug-Target Interactions Prediction in Drug Discovery</h3>
+                <p>
+                    <b>Le, P.-L., Duong, C.-T., Vinh, L., Nguyen, P.B.K., Vo, N.T.D., Tran, T.-T., Nguyen, S.-H.</b><br>
+                    <i>A Deep Learning Model for Drug--Target Interactions Prediction in Drug Discovery.</i><br>
+                    <i>Proceedings of the 14th International Symposium on Information and Communication Technology (SOICT 2025)</i>, Springer CCIS.<br> Accepted and presented at SOICT 2025; currently in press.<br>
+                    <b>(CORE B)</b>
+                </p>
+
             </div>
         </div>
     </section>
@@ -118,50 +169,58 @@
     <!-- Projects Section -->
     <section id="projects" class="section">
         <div class="container">
-            <h2 class="section-title">Research and Projects</h2>
+            <h2 class="section-title">Featured Projects</h2>
             <div class="project-grid">
                 <div class="project-card">
-                    <a href="https://github.com/HiTranh2504/Group-Recommendation-System-using-Multidimentional-Vector-Ranking-.git" target="_blank">
-                        <img src="images/project1.jpg" alt="Multidimensional Vector Ranking">
-                        <h3>Multidimensional Vector Ranking for GRS</h3>
-                        <p>2025 | International Conference on Computational Collective Intelligence. <br>ReLU-based vector ranking for group movie preferences, evaluated on MovieLens-100k.</p>
-                    </a>  
+                    <a href="#projects">
+                        <img src="images/MIRAGE.png" alt="MIRAGE Multimodal Reasoning Project">
+                        <h3>MIRAGE: Multi-Image Reasoning and Grounded Explanation Network</h3>
+                        <p>2026 | Manuscript in preparation.<br>Designed a multimodal sarcasm detection framework on MMSD3.0/MMSD2.0 with text, image, OCR, captions, and object-level reasoning; built graph-enhanced reasoning and AMP training pipeline; achieved
+                            84.30% Accuracy, 79.68% Binary-F1, and 83.44% Macro-F1 on MMSD3.0, outperforming CIRM baseline.</p>
+                    </a>
                 </div>
                 <div class="project-card">
-                    <a href="https://drive.google.com/file/d/185M1jAhiB3ksbBJcMrBrAceKLfOE7dW5/view" target="_blank">
-                        <img src="images/project2.jpg" alt="IUH Training Program Management">
-                        <h3>IUH Training Program Management</h3>
-                        <p>2024 | Young Scientist Conference at IUH.<br>System for AUN/ABET accreditation using Django and ReactJS.</p>
+                    <a href="#projects">
+                        <img src="images/RAFM_SER.png" alt="RAFM-SER++ Speech Emotion Recognition Project">
+                        <h3>RAFM-SER++: A Lightweight Multimodal Emotion Recognition Framework</h3>
+                        <p>2026 | Submitted to IEEE AVSS 2026 (under review).<br>Developed a lightweight multimodal SER framework with Residual Attention Fusion Mechanism (speech + text), BYOL-inspired cross-modal alignment, and attention-guided pooling;
+                            reached 81.10% BACC on IEMOCAP and 95.39% BACC on ESD with over 60% fewer trainable parameters than MemoCMT.</p>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <img src="images/CHURN.png" alt="MLOps End-to-End Customer Churn Prediction System">
+                    <h3>MLOps End-to-End Customer Churn Prediction System</h3>
+                    <p>2026 | Collaborative Project.<br>Built a production-style end-to-end MLOps platform for customer churn prediction, automating the full ML lifecycle from ingestion to deployment and monitoring; designed a scalable Bronze-Silver-Gold
+                        Lakehouse with Iceberg, Nessie, MinIO, Trino, and Kafka (~5,000 events/day); developed Airflow workflows for ETL, feature materialization, and parallel training of Logistic Regression, Random Forest, XGBoost, LightGBM, and CatBoost
+                        with MLflow tracking and model registry; implemented FastAPI + Gradio serving for single prediction, batch inference (up to 1,000 records/request), and Feast + Redis online features; integrated Evidently AI, Prometheus, Grafana,
+                        and Loki for drift detection and observability; achieved over 0.80 Accuracy and F1-score.</p>
                     </a>
                 </div>
                 <div class="project-card">
                     <a href="https://github.com/ngohongthong1832004/chatbot-finacial-langgraph.git" target="_blank">
-                        <img src="images/project3.jpg" alt="Agentic Financial System">
+                        <img src="images/multi-agent.png" alt="Agentic Financial System">
                         <h3>Agentic Financial System Using Langgraph.</h3>
-                        <p>2025 | Github.<br>Production-grade financial system with LangGraph, RAG, and SQL.</p>
+                        <p>2025 | Collaborative Project.<br>Production-grade financial system with LangGraph, RAG, and SQL.</p>
+                        <p>Designed and implemented an <b>Agentic Financial QA platform</b> that routes user queries through specialized workflows for query rewriting, document retrieval, SQL database access, relevance filtering, and web search fallback
+                            using
+                            <b>LangGraph</b>. <br>Integrated <b>FastAPI, FAISS, PostgreSQL (Supabase), OpenAI/Gemini APIs, and Tavily</b> into a unified backend architecture to support hybrid retrieval-augmented and structured-data reasoning.
+                            <br>Built supporting data infrastructure for financial analysis, including DJIA data ingestion, preprocessing, chunking, embedding creation, and indicator-based analytics/visualization for
+                            <b>FA</b>and <b>TA</b> use cases.</p>
+
                     </a>
                 </div>
                 <div class="project-card">
-                    <a href="https://github.com/HiTranh2504/Multimodal-Sarcasm-Detection-UIT2024.git" target="_blank">
-                        <img src="images/project4.jpg" alt="Sarcasm Detection">
-                        <h3>Multimodal Sarcasm Detection</h3>
-                        <p>2024 | UIT Data Science Challenge.<br>Multimodal classifier using XLM-RoBERTa and ViT, Top 4 Public Test.</p>
+                    <a href="https://github.com/ngohongthong1832004/chatbot-finacial-langgraph.git" target="_blank">
+                        <img src="images/GolfPose.png" alt="GolfPose Coach Agent">
+                        <h3>GolfPose Coach Agent – AI Golf Swing Coaching Platform</h3>
+                        <p>Team Leader | Vietnam Datathon 2025<br>Led the design and development of an end-to-end AI coaching platform for golf swing analysis, integrating real-time pose estimation (MediaPipe), golf club detection (YOLOv8), biomechanics-based
+                            motion analysis, ViViT-based swing quality assessment, and GPT-powered voice coaching. Delivered a full-stack solution with React, FastAPI, PostgreSQL, and Docker, supporting real-time analysis at 30–60 FPS and interactive
+                            AI-assisted training.
+                        </p>
+
                     </a>
                 </div>
-                <div class="project-card">
-                    <a href="https://github.com/HiTranh2504/ISIC-2024---Skin-Cancer-Detection-with-3D-TBP.git" target="_blank">
-                        <img src="images/project5.jpg" alt="Skin Cancer Detection">
-                        <h3>Building Skin Cancer Detection Model with 3D-TBP</h3>
-                        <p>2024 | ISIC Competition Kaggle.<br>Develop image-based CNN algorithms to identify histologically confirmed skin cancer cases with a single lesion cut from 3D TBP.</p>
-                    </a>    
-                </div>
-                <div class="project-card">
-                    <a href="https://github.com/HiTranh2504/streaming-data-realtime.git" target="_blank">
-                        <img src="images/project6.png" alt="">
-                        <h3>Streaming Data Realtime</h3>
-                        <p>2025 | Github.<br>Building an end-to-end data engineering pipeline. It covers each stage from data ingestion to processing and finally to storage, utilizing a robust tech stack that includes Apache Airflow, Python, Apache Kafka, Apache Zookeeper, Apache Spark, and Cassandra. Everything is containerized using Docker for ease of deployment and scalability.</p>
-                    </a>    
-                </div>
+
             </div>
         </div>
     </section>
@@ -169,15 +228,24 @@
     <!-- Awards Section -->
     <section id="awards" class="section">
         <div class="container">
-            <h2 class="section-title">Awards & Achievements</h2>
-            <div class="card">
-                <ul class="certificates">
-                    <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/PQYNHSD2ZI77" target="_blank">Google Data Analytics Certificate</a></li>
-                    <li><a href="https://drive.google.com/file/d/1wRSRtXG0dbkwP07nl_M3I6zx586Wqree/view?usp=sharing" target="_blank">ASEAN Data Science Explorers Certificate</a></li>
-                    <li><a href="https://drive.google.com/file/d/1BVZbQQg6ni6le7MNqjbgm_GpN4sfhnw8/view" target="_blank">Merged Alpha Performance 2024, Worldquant Brain Co. - Rank 9 Vietnam, Rank 42 Global</a></li>
-                    <li><a href="https://drive.google.com/file/d/19eF99dTv9DPmAaHulal4T2EASMXvIMVK/view" target="_blank">International QUANT Championship 2024, Worldquant Brain Co. - Top 20% Global</a></li>
-                    <li>Manager & Mentor, IUH AI Club - Organized Python course for over 250 students</li>
-                </ul>
+            <h2 class="section-title">Hornors, Awards & Activities</h2>
+            <div class="card certificates">
+                <h3>Excellent Research Internship</h3>
+                <p>2025 | National Chung Cheng University (Taiwan) | Supervisor: Prof. Wen-Nung Lie<br> Conducted research on single-image 3D Human Mesh Reconstruction using diffusion-based models. Proposed ScoreNet-X, a geometry-driven scoring framework
+                    for multi-hypothesis evaluation. </p>
+            </div>
+            <div class="card certificates">
+                <h3>Encouragement Prize - Vietnam Datathon 2025</h3>
+                <p>2025 | (Team Leader) <br> Led the development of GolfPose Coach Agent, an AI-driven sports analytics platform combining MediaPipe, YOLOv8, Vision Transformers, and LLM reasoning for real-time golf swing analysis and coaching. </p>
+            </div>
+            <div class="card certificates">
+                <h3>International QUANT Championship 2024, Worldquant Brain Co.</h3>
+                <p>2024 | Top 20% of Team Globaly<br>Participated in an international quantitative research competition organized by WorldQuant Brain, focusing on developing and evaluating alpha models for financial market prediction through statistical
+                    analysis, hypothesis testing, and data-driven quantitative strategies.</p>
+            </div>
+            <div class="card certificates">
+                <h3>Administrator & Mentor, AI Club IUH (Data Innovation Lab)</h3>
+                <p> Organized Python course & problem Based Learning for over 250 students</p>
             </div>
         </div>
     </section>
@@ -186,15 +254,85 @@
     <section id="skills" class="section">
         <div class="container">
             <h2 class="section-title">Skills</h2>
-            <div class="card">
-                <ul class="skill-list">
-                    <li><i class="fas fa-check-circle"></i> Python (Data Science, Automation, Scripting)</li>
-                    <li><i class="fas fa-check-circle"></i> SQL </li>
-                    <li><i class="fas fa-check-circle"></i> Machine Learning & Deep Learning (Scikit-learn, PyTorch, TensorFlow)</li>
-                    <li><i class="fas fa-check-circle"></i> Data Visualization (Matplotlib, Seaborn, Tableau)</li>
-                    <li><i class="fas fa-check-circle"></i> Financial & Quantitative Analysis (Alpha Design, Market Research)</li>
-                    <li><i class="fas fa-check-circle"></i> Tools: Git, LangGraph, Langchain, Hugging Face, Google Colab</li>
-                </ul>
+            <div class="skills-grid">
+                <div class="card skill-card">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">C</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <h3>Machine Learning &amp; AI</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Statistical Modeling</span>
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Multimodal Learning</span>
+                        <span class="tag">LLMs</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">Agentic AI</span>
+                        <span class="tag">LangGraph</span>
+                        <span class="tag">LangChain</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <h3>Data Engineering &amp; MLOps</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Apache Kafka</span>
+                        <span class="tag">Airflow</span>
+                        <span class="tag">MLflow</span>
+                        <span class="tag">Feast</span>
+                        <span class="tag">Redis</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Grafana</span>
+                        <span class="tag">Prometheus</span>
+                        <span class="tag">Evidently AI</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <h3>Data &amp; Visualization</h3>
+                    <div class="skill-tags">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Supabase</span>
+                        <span class="tag">FAISS</span>
+                        <span class="tag">Matplotlib</span>
+                        <span class="tag">Seaborn</span>
+                        <span class="tag">Tableau</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <h3>Research Areas</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Human Pose Estimation</span>
+                        <span class="tag">3D Human Mesh Reconstruction</span>
+                        <span class="tag">Multimodal Reasoning</span>
+                        <span class="tag">Sports Analytics</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <h3>Tools &amp; Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Hugging Face</span>
+                        <span class="tag">ONNX Runtime</span>
+                        <span class="tag">Google Colab</span>
+                        <span class="tag">Kaggle</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">NVIDIA CUDA</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -230,4 +368,5 @@
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
